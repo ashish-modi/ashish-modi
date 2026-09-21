@@ -4,6 +4,8 @@
 
 Software Development Engineer and Machine Learning Researcher. Recently completed my M.Tech in Computer Science Engineering (Research Assistantship) at IIT Delhi. Ex-Cognizant engineer with industry experience in backend development and production systems. My research focuses on adversarial robustness of automotive Intrusion Detection Systems and CAN Bus security. Skilled in Python, C++, PyTorch, TensorFlow, Django and Docker. LeetCode rating 1684 with 500+ DSA problems solved. Stanford/DeepLearning.AI certified in Machine Learning.
 
+Recent work focuses on agentic AI systems built with LangChain and LangGraph: modelling multi-turn conversations as state graphs with conditional tool routing, human-in-the-loop approval gates, and persistent state backed by SQLite and Postgres checkpointers so threads survive restarts. This includes retrieval-augmented generation over user-uploaded documents with FAISS, external tool integration through MCP servers, long-term memory extraction using Pydantic structured output and LangSmith tracing for observability.
+
 ## My Github Stats
 
 [![My GitHub stats](https://github-readme-stats.vercel.app/api?username=ashish-modi&show_icons=true&theme=default)](https://github.com/ashish-modi)
