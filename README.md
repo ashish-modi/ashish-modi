@@ -26,9 +26,9 @@ Recent work focuses on agentic AI systems built with LangChain and LangGraph: mo
 [![LeetCode Stats](https://leetcard.jacoblin.cool/ashish_modi_?ext=heatmap)](https://leetcode.com/u/ashish_modi_/)
 
 ## Featured Work
-
-- 🔐 **CAN IDS Benchmarking Framework (CAN Rakshak)** : end-to-end pipeline from raw CAN traffic to trained, adversarially-evaluated intrusion detectors; rewrote the encoding hot path for a ~2× speedup.
-- 🎯 **Black-Box IDS Evasion Pipeline** — five-stage streaming pipeline; a greedy black-box search dropped a deep-learning detector's recall from 0.90 to 0.00 in ~37 queries per frame.
+<!-- 
+- 🔐 **CAN IDS Benchmarking Framework (CAN Rakshak)** : end-to-end pipeline from raw CAN traffic to trained, adversarially-evaluated intrusion detectors; rewrote the encoding hot path for a ~2× speedup. -->
+<!-- - 🎯 **Black-Box IDS Evasion Pipeline** — five-stage streaming pipeline; a greedy black-box search dropped a deep-learning detector's recall from 0.90 to 0.00 in ~37 queries per frame. -->
 - 🤖 **Agentic AI Chatbot (RAG)** — stateful multi-turn LangGraph chatbot with conditional tool routing (web search, calculator, stock-price, MCP servers), sequential/parallel/subgraph workflows, human-in-the-loop approval gates and PDF-RAG via FAISS; served through Streamlit with token-level streaming and resumable multi-thread history.
 - 🎥 **RAG QA over Video Transcripts** — LangChain + FAISS retrieval pipeline with context-grounded answers.
 - 📡 **Custom TFTP (C++)** — RFC 1350-compliant server/client with block-wise transfer and Huffman coding on the wire.
